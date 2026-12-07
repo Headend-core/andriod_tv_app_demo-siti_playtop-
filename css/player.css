@@ -108,8 +108,8 @@
   position: absolute;
   inset: 0 auto 0 0;
   width: 100%;
-  background: linear-gradient(90deg, #E51B24, #FF2FB3);
-  box-shadow: 0 0 10px rgba(255, 47, 179, 0.6);
+  background: linear-gradient(90deg, #FFE066, #F08C00);
+  box-shadow: 0 0 10px rgba(255, 194, 26, 0.6);
 }
 
 #screen-player-modal .player-buttons-strip {
@@ -429,7 +429,7 @@
   margin-right: 12px;
   vertical-align: -2px;
   border-radius: 4px;
-  background: linear-gradient(180deg, #FF2FB3, #8B5CF6);
+  background: linear-gradient(180deg, #FFC21A, #F08C00);
 }
 .player-rail-hint {
   font-size: 0.85rem;

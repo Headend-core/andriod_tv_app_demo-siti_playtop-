@@ -3326,8 +3326,8 @@
 
 /* Matching the purple active box around TV Shows (9) from media_1794046783136_d5118588.jpg */
 .benefits-cat-btn.benefits-cat-active {
-  background: rgba(139, 92, 246, 0.15);
-  border-color: #8B5CF6;
+  background: rgba(255, 194, 26, 0.15);
+  border-color: #F08C00;
   color: #FFFFFF;
   font-weight: 600;
 }

@@ -47,7 +47,7 @@
 
 .subs-catv      { --tab-accent: #F43F5E; }
 .subs-broadband { --tab-accent: #38BDF8; }
-.subs-ott       { --tab-accent: #A78BFA; }
+.subs-ott       { --tab-accent: #FFD54A; }
 
 .subs-tab-icon {
   width: 50px;
@@ -267,7 +267,7 @@
 }
 
 .catv-btn-recharge {
-  background: var(--grad-brand, linear-gradient(90deg, #E51B24 0%, #FF2FB3 100%));
+  background: var(--grad-brand, linear-gradient(90deg, #FFE066 0%, #F08C00 100%));
   color: #FFFFFF;
   border: 1.5px solid transparent;
 }
